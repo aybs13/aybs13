@@ -40,15 +40,6 @@ I'm a **full-stack JavaScript developer** who enjoys building things end to end,
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img width="100%" src="./profile-summary-card-output/dracula/0-profile-details.svg" alt="Profile details" />
-</div>
-
-<div align="center">
-  <img width="49%" src="./profile-summary-card-output/dracula/3-stats.svg" alt="GitHub stats" />
-  <img width="49%" src="./profile-summary-card-output/dracula/2-most-commit-language.svg" alt="Most commit language" />
-</div>
-
-<div align="center">
   <img src="https://streak-stats.demolab.com?user=aybs13&theme=dracula&hide_border=true&background=1a1b27&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa" alt="GitHub streak" />
 </div>
 
